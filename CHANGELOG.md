@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-08
+
+### Added
+
+- Definition of Ready, Definition of Done and GitHub conventions as rule texts under `docs/` (#6).
+- Issue forms for epic, feature, story and bug, and a pull request template with the Definition of Done table and the OWASP Top 10:2025 review (#6).
+- `CLAUDE.md` with the short form of the rules (#6).
+
 ## [0.1.0] - 2026-12-08
 
 ### Added

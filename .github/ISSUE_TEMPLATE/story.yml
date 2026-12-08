@@ -1,0 +1,32 @@
+name: Story
+description: A user story that is a sub-issue of a feature
+labels: ["story"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English. See `docs/definition-of-ready.md`. Add an area label, the project, the milestone and the parent issue in the sidebar.
+  - type: textarea
+    id: sentence
+    attributes:
+      label: Story sentence
+      description: "Format: As a <role>, I want <goal>, so that <benefit>"
+      placeholder: As a <role>, I want <goal>, so that <benefit>
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: "One checkbox per criterion. ID is #<issue>-AC<number>. Each criterion has exactly one observable result."
+      value: |
+        - [ ] `#<issue>-AC1` **Given** … **When** … **Then** …
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Boundaries
+      description: Obvious extensions that are not part of this story
+    validations:
+      required: false
