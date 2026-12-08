@@ -1,3 +1,5 @@
+import { extractChangelogSection } from "../release/extract-changelog";
+
 export interface VersionInput {
   prVersion: string;
   mainVersion: string;
@@ -20,17 +22,6 @@ function isHigher(candidate: string, base: string): boolean {
   return false;
 }
 
-function sectionOf(changelog: string, version: string): string | null {
-  const lines = changelog.split("\n");
-  const start = lines.findIndex((line) => line.startsWith(`## [${version}]`));
-  if (start === -1) {
-    return null;
-  }
-  const rest = lines.slice(start + 1);
-  const end = rest.findIndex((line) => line.startsWith("## "));
-  return (end === -1 ? rest : rest.slice(0, end)).join("\n");
-}
-
 /** Every pull request raises the version and documents it in the changelog with an issue reference. */
 export function checkVersion({ prVersion, mainVersion, changelog }: VersionInput): string[] {
   const findings: string[] = [];
@@ -38,10 +29,14 @@ export function checkVersion({ prVersion, mainVersion, changelog }: VersionInput
     findings.push(`Version ${prVersion} is not higher than ${mainVersion} on main.`);
     return findings;
   }
-  const section = sectionOf(changelog, prVersion);
-  if (section === null) {
-    findings.push(`CHANGELOG.md has no section "## [${prVersion}]".`);
-  } else if (!/#\d+/.test(section)) {
+  let section: string;
+  try {
+    section = extractChangelogSection(changelog, prVersion);
+  } catch (error) {
+    findings.push((error as Error).message);
+    return findings;
+  }
+  if (!/#\d+/.test(section)) {
     findings.push(`The CHANGELOG.md section for ${prVersion} does not reference an issue.`);
   }
   return findings;
