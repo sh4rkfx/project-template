@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0] - 2026-12-08
+
+### Added
+
+- Sample feature under `src/sample/` with a unit test and an integration test, so the template proves its rules on itself (#13).
+- README: what the template enforces, how to create a project from it, the setup script, writing a test with `acTest`, the dashboard, and private repositories (#13).
+
 ## [0.8.0] - 2026-12-08
 
 ### Added

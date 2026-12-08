@@ -1,6 +1,6 @@
 {
   "name": "project-template",
-  "version": "0.8.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Project template that enforces a Definition of Ready and Definition of Done",
   "type": "module",
