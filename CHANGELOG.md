@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-12-08
+
+### Added
+
+- Rule checks as functions and as `tsx tools/checks/cli.ts <check>`: skipped tests, coverage baseline, traceability of acceptance criteria, version and changelog, pull request sidebar, branch name (#9).
+- `coverage-baseline.json` with the line coverage a pull request must not fall below (#9).
+
 ## [0.4.0] - 2026-12-08
 
 ### Added

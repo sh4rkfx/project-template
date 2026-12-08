@@ -1,6 +1,6 @@
 {
   "name": "project-template",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "description": "Project template that enforces a Definition of Ready and Definition of Done",
   "type": "module",
@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run --coverage",
     "check": "npm run lint && npm run format:check && npm run typecheck && npm test",
-    "dashboard": "tsx tools/dashboard/cli.ts"
+    "dashboard": "tsx tools/dashboard/cli.ts",
+    "check:rules": "tsx tools/checks/cli.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
