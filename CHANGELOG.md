@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.8.0] - 2026-12-08
+
+### Added
+
+- `scripts/setup-repo.sh`: creates labels, milestone and project board, the merge rules for the default branch, dependency alerts, GitHub Pages and the optional `PROJECT_READ_TOKEN` secret; `--dry-run` prints the commands instead (#12).
+
 ## [0.7.0] - 2026-12-08
 
 ### Added
