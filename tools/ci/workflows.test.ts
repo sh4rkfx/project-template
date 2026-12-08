@@ -80,3 +80,22 @@ acTest(
     expect(load("ci.yml").jobs["pr-rules"]?.if).toBe("github.event_name == 'pull_request'");
   },
 );
+
+acTest(
+  "#11-AC3",
+  {
+    given: "the release workflow file",
+    when: "it is parsed",
+    then: "it runs on pushes to main and may write contents and deploy GitHub Pages",
+  },
+  () => {
+    const workflow = load("release.yml");
+    expect(Object.keys(workflow.on)).toEqual(["push"]);
+    expect(workflow.on.push?.branches).toEqual(["main"]);
+    expect(workflow.permissions).toMatchObject({
+      contents: "write",
+      pages: "write",
+      "id-token": "write",
+    });
+  },
+);

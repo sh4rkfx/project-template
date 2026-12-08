@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] - 2026-12-08
+
+### Added
+
+- Release workflow: every push to `main` tags the version, publishes a GitHub release with that version's changelog section and deploys the test dashboard to GitHub Pages (#11).
+- `extractChangelogSection`, also used by the version check (#11).
+
 ## [0.6.0] - 2026-12-08
 
 ### Added
