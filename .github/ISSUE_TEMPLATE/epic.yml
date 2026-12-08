@@ -1,0 +1,23 @@
+name: Epic
+description: An outcome that groups features
+labels: ["epic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English. See `docs/definition-of-ready.md`. Add an area label, the project, the milestone and the parent issue in the sidebar.
+  - type: textarea
+    id: sentence
+    attributes:
+      label: Story sentence
+      description: "Format: As a <role>, I want <goal>, so that <benefit>"
+      placeholder: As a <role>, I want <goal>, so that <benefit>
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What is true when this epic is done. The closing comment compares the result with this.
+    validations:
+      required: true

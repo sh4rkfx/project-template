@@ -1,0 +1,23 @@
+name: Feature
+description: A feature that is a sub-issue of an epic and groups stories
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English. See `docs/definition-of-ready.md`. Add an area label, the project, the milestone and the parent issue in the sidebar.
+  - type: textarea
+    id: sentence
+    attributes:
+      label: Story sentence
+      description: "Format: As a <role>, I want <goal>, so that <benefit>"
+      placeholder: As a <role>, I want <goal>, so that <benefit>
+    validations:
+      required: true
+  - type: textarea
+    id: integration
+    attributes:
+      label: Integration test
+      description: What the integration test of this feature has to show
+    validations:
+      required: false

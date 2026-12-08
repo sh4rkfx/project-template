@@ -1,0 +1,31 @@
+name: Bug
+description: A defect, tracked like a story
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English. See `docs/definition-of-ready.md`. Add an area label, the project, the milestone and the parent issue in the sidebar.
+  - type: textarea
+    id: sentence
+    attributes:
+      label: Story sentence
+      description: "Format: As a <role>, I want <goal>, so that <benefit>"
+      placeholder: As a <role>, I want <goal>, so that <benefit>
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: "The expected behavior as Given/When/Then. ID is #<issue>-AC<number>."
+      value: |
+        - [ ] `#<issue>-AC1` **Given** … **When** … **Then** …
+    validations:
+      required: true
