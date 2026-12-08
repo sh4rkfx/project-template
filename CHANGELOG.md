@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.0] - 2026-12-08
+
+### Added
+
+- CI workflow with the jobs `quality`, `tests`, `pr-rules` and `security`; the test dashboard is uploaded as a workflow artifact on every run (#10).
+
 ## [0.5.1] - 2026-12-08
 
 ### Fixed
