@@ -1,0 +1,8 @@
+node_modules
+coverage
+test-results
+dashboard
+.superpowers
+package-lock.json
+docs/superpowers
+**/__fixtures__
