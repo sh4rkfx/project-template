@@ -1,0 +1,74 @@
+{
+  "numTotalTestSuites": 1,
+  "numPassedTestSuites": 0,
+  "numFailedTestSuites": 1,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 3,
+  "numPassedTests": 1,
+  "numFailedTests": 1,
+  "numPendingTests": 1,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796740477950,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "fullName": "#39-AC1 | Given two numbers | When they are added | Then the sum is returned",
+          "status": "passed",
+          "title": "#39-AC1 | Given two numbers | When they are added | Then the sum is returned",
+          "duration": 1.2041279999999972,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "#39-AC2 | Given an empty cart | When one item is added | Then the cart shows 1 item",
+          "status": "failed",
+          "title": "#39-AC2 | Given an empty cart | When one item is added | Then the cart shows 1 item",
+          "duration": 3.686743000000007,
+          "failureMessages": [
+            "AssertionError: expected 1 to be 2 // Object.is equality\n    at /repo/tests/sample.test.ts:8:17\n    at new Promise (<anonymous>)\n    at new Promise (<anonymous>)"
+          ],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "#39-AC3 | Given a full cart | When it is cleared | Then the cart is empty",
+          "status": "skipped",
+          "title": "#39-AC3 | Given a full cart | When it is cleared | Then the cart is empty",
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796740478061,
+      "endTime": 1796740478065.6868,
+      "status": "failed",
+      "message": "",
+      "name": "/repo/tests/sample.test.ts"
+    }
+  ]
+}
